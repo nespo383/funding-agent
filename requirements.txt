@@ -1,0 +1,11 @@
+# Funding Agent v2.0 - Dependencies
+# Fase 0-1.1
+
+# Configurazione
+python-dotenv>=1.0.0
+
+# HTTP async
+aiohttp>=3.9.0
+
+# SSL certificates
+certifi>=2023.0.0
